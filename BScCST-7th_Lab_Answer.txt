@@ -1,0 +1,10 @@
+Lab Test Answers
+
+1. Total commits in repository: 10
+
+2. Created branch:
+BSCCSIT_Lab_Test
+
+3. Listed local and remote branches.
+
+4. Created answer file and committed changes.5. First additional modification.6. Second additional modification.

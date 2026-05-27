@@ -7,4 +7,4 @@ BSCCSIT_Lab_Test
 
 3. Listed local and remote branches.
 
-4. Created answer file and committed changes.5. First additional modification.6. Second additional modification.
+4. Created answer file and committed changes.5. First additional modification.6. Second additional modification.5. First additional update.
